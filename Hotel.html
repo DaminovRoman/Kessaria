@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kessaria — отель на известняковом мысе, Южный берег</title>
+<meta name="description" content="Kessaria — пятизвёздочный отель на скалистом мысе южного побережья. Двенадцать номеров и вилл, терраса на краю горизонта, кухня из утреннего улова. Тишина как форма роскоши.">
+<meta name="keywords" content="Kessaria, пятизвёздочный отель, luxury отель у моря, вилла на скале, спа отель, отдых на побережье">
+<meta name="author" content="Kessaria">
+<link rel="canonical" href="https://kessaria.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kessaria — отель на известняковом мысе">
+<meta property="og:description" content="Двенадцать номеров и вилл на скале над морем. Терраса, растворяющаяся в горизонте. Тишина как форма роскоши.">
+<meta property="og:image" content="https://kessaria.com/assets/og-cover.jpg">
+<meta property="og:url" content="https://kessaria.com/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Kessaria">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kessaria — отель на известняковом мысе">
+<meta name="twitter:description" content="Двенадцать номеров и вилл на скале над морем. Терраса, растворяющаяся в горизонте.">
+<meta name="twitter:image" content="https://kessaria.com/assets/og-cover.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F7F4EE'/%3E%3Cline x1='4' y1='20' x2='28' y2='20' stroke='%23A9835C' stroke-width='1.5'/%3E%3C/svg%3E">
+
+<!-- Preconnect -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,340;9..144,440;9..144,540&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="Hotel.css">
+<style>
+  .hero__media img,
+  .room-card__image img,
+  .gallery__item img,
+  .offer-card__media img,
+  .about__image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero__media, .room-card__image, .gallery__item, .offer-card__media,
+  .about__image {
+    position: relative;
+    overflow: hidden;
+  }
+</style>
+<!-- Schema.org: LodgingBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Kessaria",
+  "description": "Пятизвёздочный отель на известняковом мысе южного побережья. Двенадцать номеров и вилл, терраса на краю горизонта.",
+  "image": "https://kessaria.com/assets/og-cover.jpg",
+  "url": "https://kessaria.com/",
+  "telephone": "+7-800-555-0147",
+  "priceRange": "от 68 000 ₽",
+  "starRating": { "@type": "Rating", "ratingValue": "5" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Мыс Караташ, побережье",
+    "addressLocality": "Южный берег",
+    "addressCountry": "RU"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 44.4934, "longitude": 34.1719 },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Приватный пляж" },
+    { "@type": "LocationFeatureSpecification", "name": "Открытый бассейн с подогревом" },
+    { "@type": "LocationFeatureSpecification", "name": "Спа и хаммам" },
+    { "@type": "LocationFeatureSpecification", "name": "Ресторан авторской кухни" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "214"
+  }
+}
+</script>
+
+<!-- Schema.org: LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Kessaria",
+  "image": "https://kessaria.com/assets/og-cover.jpg",
+  "priceRange": "от 68 000 ₽",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Мыс Караташ, побережье",
+    "addressLocality": "Южный берег",
+    "addressCountry": "RU"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+}
+</script>
+
+<!-- Schema.org: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Во сколько заезд и выезд в Kessaria?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Заезд — с 15:00, выезд — до 12:00. Ранний заезд и поздний выезд возможны по договорённости, в зависимости от загрузки." }
+    },
+    {
+      "@type": "Question",
+      "name": "Есть ли трансфер от аэропорта?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Да, отель организует индивидуальный трансфер от ближайшего аэропорта. Время в пути — около 50 минут." }
+    },
+    {
+      "@type": "Question",
+      "name": "Подходит ли Kessaria для отдыха с детьми?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Семейные виллы и детский клуб рассчитаны на гостей с детьми от 4 лет. Часть территории у скального края огорожена и находится под присмотром." }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли забронировать весь отель целиком?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Да, для мероприятий и закрытых событий Kessaria предоставляется целиком — по предварительному запросу не менее чем за 60 дней." }
+    }
+  ]
+}
+</script>
+
+<!-- Schema.org: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kessaria.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Номера", "item": "https://kessaria.com/#rooms" },
+    { "@type": "ListItem", "position": 3, "name": "Бронирование", "item": "https://kessaria.com/#booking" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__mark">
+    <span class="preloader__word">Kessaria</span>
+    <span class="preloader__line"></span>
+  </div>
+</div>
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="#top" class="header__logo" aria-label="Kessaria — на главную">Kessaria</a>
+
+    <nav class="header__nav" id="primaryNav" aria-label="Основная навигация">
+      <a href="#about" class="header__link">Отель</a>
+      <a href="#rooms" class="header__link">Номера</a>
+      <a href="#dining" class="header__link">Ресторан</a>
+      <a href="#spa" class="header__link">Спа</a>
+      <a href="#gallery" class="header__link">Галерея</a>
+      <a href="#contact" class="header__link">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      
+      <button class="burger" id="burgerBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+    
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Закрыть меню">
+  <span></span>
+  <span></span>
+  </button>
+  <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+    <a href="#about" class="mobile-menu__link"><span>01</span>Отель</a>
+    <a href="#rooms" class="mobile-menu__link"><span>02</span>Номера</a>
+    <a href="#dining" class="mobile-menu__link"><span>03</span>Ресторан</a>
+    <a href="#spa" class="mobile-menu__link"><span>04</span>Спа</a>
+    <a href="#gallery" class="mobile-menu__link"><span>05</span>Галерея</a>
+    <a href="#contact" class="mobile-menu__link"><span>06</span>Контакты</a>
+  </nav>
+  
+</div>
+
+<main id="main">
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__media" id="heroMedia">
+      <img src="img/1.jpg" alt="Отель Kessaria на известняковом мысе, вид на террасу и горизонт" loading="eager">
+      <div class="hero__gradient"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal" data-reveal>Южный берег · мыс Караташ</p>
+      <h1 class="hero__title">
+        <span class="reveal-line"><span class="reveal-word">Тишина.</span></span>
+        <span class="reveal-line"><span class="reveal-word">Пространство.</span></span>
+        <span class="reveal-line"><span class="reveal-word">Край&nbsp;горизонта.</span></span>
+      </h1>
+      <p class="hero__subtitle reveal" data-reveal>Отель, вырезанный из известнякового мыса — там, где терраса перестаёт быть террасой и становится продолжением моря.</p>
+
+      <div class="hero__actions reveal" data-reveal>
+        <a href="#booking" class="btn btn--primary btn--magnetic" data-magnetic>Забронировать номер</a>
+        <a href="#rooms" class="btn btn--primary btn--magnetic" data-magnetic>Смотреть номера</a>
+      </div>
+    </div>
+
+    
+
+    <div class="hero__horizon" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ 2. ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__intro">
+        <p class="eyebrow reveal" data-reveal>Философия</p>
+        <h2 class="section-title reveal" data-reveal>Дом, встроенный<br>в скалу, а не поставленный на неё</h2>
+      </div>
+
+      <div class="about__body">
+        <p class="about__lead reveal" data-reveal>В 2019 году архитектурное бюро получило одно условие: не срезать ни одного метра известнякового мыса. Двенадцать номеров расположились так, как позволил рельеф — уступами, вдоль естественной линии скалы, обращённые туда, где небо встречается с водой.</p>
+
+        <div class="about__facts">
+          <div class="about__fact reveal" data-reveal>
+            <span class="about__fact-num">2019</span>
+            <span class="about__fact-label">год открытия</span>
+          </div>
+          <div class="about__fact reveal" data-reveal>
+            <span class="about__fact-num">12</span>
+            <span class="about__fact-label">номеров и вилл</span>
+          </div>
+          <div class="about__fact reveal" data-reveal>
+            <span class="about__fact-num">340</span>
+            <span class="about__fact-label">метров береговой линии</span>
+          </div>
+          <div class="about__fact reveal" data-reveal>
+            <span class="about__fact-num">1:4</span>
+            <span class="about__fact-label">соотношение персонала к гостям</span>
+          </div>
+        </div>
+
+        <p class="about__note reveal" data-reveal>Строительный камень добывали в двух километрах от участка — тот же известняк, что и в скале, на которой стоит отель. Здание не спорит с ландшафтом: оно продолжает его.</p>
+      </div>
+    </div>
+
+    <div class="about__image-strip" aria-hidden="true">
+      <div class="about__image about__image--1 parallax" data-parallax="0.15"><img src="img/19.jpg" alt=""></div>
+      <div class="about__image about__image--2 parallax" data-parallax="0.3"><img src="img/20.jpg" alt=""></div>
+      
+    </div>
+  </section>
+
+  <!-- ============ 3. ROOMS ============ -->
+  <section class="rooms" id="rooms">
+    <div class="container">
+      <div class="rooms__header">
+        <p class="eyebrow reveal" data-reveal>Проживание</p>
+        <h2 class="section-title reveal" data-reveal>Двенадцать пространств.<br>Ни одного одинакового вида.</h2>
+        <p class="rooms__intro reveal" data-reveal>Расположение номера определял рельеф скалы, а не номер по каталогу — поэтому у каждого угол к морю свой.</p>
+      </div>
+
+      <div class="rooms__grid">
+
+        <article class="room-card reveal" data-reveal>
+          <div class="room-card__media">
+            <div class="room-card__image--deluxe"><img src="img/1.jpg" alt="Deluxe Room" loading="lazy"></div>
+            <span class="room-card__area">52 м²</span>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Deluxe Room</h3>
+            <p class="room-card__desc">Первый уступ скалы. Балкон на уровне кроны олив, звук моря без его вида.</p>
+            <div class="room-card__meta">
+              <span>2 гостя</span>
+              <span class="room-card__dot"></span>
+              <span>Вид на сад</span>
+            </div>
+            <a href="#booking" class="room-card__link">Подробнее о номере →</a>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-reveal>
+          <div class="room-card__media">
+            <div class="room-card__image--junior"><img src="img/2.jpg" alt="Junior Suite" loading="lazy"></div>
+            <span class="room-card__area">68 м²</span>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Junior Suite</h3>
+            <p class="room-card__desc">Угловое остекление во всю стену. Утренний свет заходит с востока и остаётся до полудня.</p>
+            <div class="room-card__meta">
+              <span>2 гостя</span>
+              <span class="room-card__dot"></span>
+              <span>Вид на море</span>
+            </div>
+            <a href="#booking" class="room-card__link">Подробнее о номере →</a>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-reveal>
+          <div class="room-card__media">
+            <div class="room-card__image--executive"><img src="img/3.jpg" alt="Executive Suite" loading="lazy"></div>
+            <span class="room-card__area">84 м²</span>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Executive Suite</h3>
+            <p class="room-card__desc">Отдельная гостиная и терраса с приватным плавательным бассейном на восемь метров.</p>
+            <div class="room-card__meta">
+              <span>2 гостя</span>
+              <span class="room-card__dot"></span>
+              <span>Приватный бассейн</span>
+            </div>
+            <a href="#booking" class="room-card__link">Подробнее о номере →</a>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-reveal>
+          <div class="room-card__media">
+            <div class="room-card__image--family"><img src="img/4.jpg" alt="Family Suite" loading="lazy"></div>
+            <span class="room-card__area">110 м²</span>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Family Suite</h3>
+            <p class="room-card__desc">Две спальни на разных уровнях, общая терраса и лестница прямо к пляжу.</p>
+            <div class="room-card__meta">
+              <span>4 гостя</span>
+              <span class="room-card__dot"></span>
+              <span>Выход к пляжу</span>
+            </div>
+            <a href="#booking" class="room-card__link">Подробнее о номере →</a>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-reveal>
+          <div class="room-card__media">
+            <div class="room-card__image--presidential"><img src="img/5.jpg" alt="Presidential Suite" loading="lazy"></div>
+            <span class="room-card__area">160 м²</span>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Presidential Suite</h3>
+            <p class="room-card__desc">Верхняя точка мыса. Терраса на 270 градусов и обеденная зона на открытом воздухе.</p>
+            <div class="room-card__meta">
+              <span>2 гостя</span>
+              <span class="room-card__dot"></span>
+              <span>Панорама 270°</span>
+            </div>
+            <a href="#booking" class="room-card__link">Подробнее о номере →</a>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-reveal>
+          <div class="room-card__media">
+            <div class="room-card__image--villa"><img src="img/6.jpg" alt="Private Villa" loading="lazy"></div>
+            <span class="room-card__area">240 м²</span>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Private Villa</h3>
+            <p class="room-card__desc">Отдельно стоящий дом на краю мыса. Свой персонал, своя кухня, свой спуск к воде.</p>
+            <div class="room-card__meta">
+              <span>6 гостей</span>
+              <span class="room-card__dot"></span>
+              <span>Отдельный вход</span>
+            </div>
+            <a href="#booking" class="room-card__link">Подробнее о номере →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. INFRASTRUCTURE ============ -->
+  <section class="amenities" id="amenities">
+    <div class="container">
+      <div class="amenities__header">
+        <p class="eyebrow reveal" data-reveal>Территория</p>
+        <h2 class="section-title reveal" data-reveal>То, что окружает номер</h2>
+      </div>
+
+      <div class="amenities__grid">
+        <div class="amenity-card reveal" data-reveal>
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M8 26c3-4 6-4 9 0s6 4 9 0 6-4 9 0" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M8 32c3-4 6-4 9 0s6 4 9 0 6-4 9 0" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" opacity="0.4"/><circle cx="20" cy="12" r="5" stroke="currentColor" stroke-width="1.3"/></svg>
+          </div>
+          <h3 class="amenity-card__title">Infinity Pool</h3>
+          <p class="amenity-card__desc">32 метра вдоль края скалы. Граница воды и горизонта стирается после полудня.</p>
+        </div>
+
+        <div class="amenity-card reveal" data-reveal>
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 6c-6 6-9 12-9 17a9 9 0 0018 0c0-5-3-11-9-17z" stroke="currentColor" stroke-width="1.3"/></svg>
+          </div>
+          <h3 class="amenity-card__title">Spa Kessaria</h3>
+          <p class="amenity-card__desc">Пять кабинетов, хаммам из того же известняка, что и фасад отеля.</p>
+        </div>
+
+        <div class="amenity-card reveal" data-reveal>
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="9" y="14" width="22" height="15" rx="1" stroke="currentColor" stroke-width="1.3"/><path d="M14 14V10a6 6 0 0112 0v4" stroke="currentColor" stroke-width="1.3"/></svg>
+          </div>
+          <h3 class="amenity-card__title">Ресторан Aeliana</h3>
+          <p class="amenity-card__desc">Открытая кухня, улов доставляют к семи утра, меню пишут заново каждый день.</p>
+        </div>
+
+        <div class="amenity-card reveal" data-reveal>
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M12 30V16l8-8 8 8v14" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M17 30v-8h6v8" stroke="currentColor" stroke-width="1.3"/></svg>
+          </div>
+          <h3 class="amenity-card__title">Винный погреб</h3>
+          <p class="amenity-card__desc">Высечен в скале на шесть метров вниз. Триста восемьдесят позиций, температура держится сама.</p>
+        </div>
+
+        <div class="amenity-card reveal" data-reveal>
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="1.3"/><path d="M20 13v7l5 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="amenity-card__title">Фитнес-павильон</h3>
+          <p class="amenity-card__desc">Стеклянный куб над водой, открыт с пяти утра — до восхода в зале почти никого.</p>
+        </div>
+
+        <div class="amenity-card reveal" data-reveal>
+          <div class="amenity-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M6 30c4-14 10-21 14-21s10 7 14 21" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M6 30h28" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="amenity-card__title">Частный пляж</h3>
+          <p class="amenity-card__desc">Спуск по вырубленной в скале лестнице. Вход на пляж — только для гостей отеля.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <div class="gallery__header container">
+      <p class="eyebrow reveal" data-reveal>Взгляд изнутри</p>
+      <h2 class="section-title reveal" data-reveal>Галерея</h2>
+    </div>
+
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--1 reveal" data-reveal><img src="img/11.jpg" alt="Терраса Presidential Suite, закат" loading="lazy"><div class="gallery__caption"></div></div>
+      <div class="gallery__item gallery__item--2 reveal" data-reveal><img src="img/12.jpg" alt="Известняковый фасад, южное крыло" loading="lazy"><div class="gallery__caption"></div></div>
+      <div class="gallery__item gallery__item--3 reveal" data-reveal><img src="img/13.jpg" alt="Infinity Pool, полдень" loading="lazy"><div class="gallery__caption"></div></div>
+      <div class="gallery__item gallery__item--4 reveal" data-reveal><img src="img/14.jpg" alt="Ресторан Aeliana, открытая кухня" loading="lazy"><div class="gallery__caption"></div></div>
+      <div class="gallery__item gallery__item--5 reveal" data-reveal><img src="img/15.jpg" alt="Спуск к частному пляжу" loading="lazy"><div class="gallery__caption"></div></div>
+      <div class="gallery__item gallery__item--6 reveal" data-reveal><img src="img/16.jpg" alt="Спа, кабинет для массажа" loading="lazy"><div class="gallery__caption"></div></div>
+      <div class="gallery__item gallery__item--7 reveal" data-reveal><img src="img/17.jpg" alt="Private Villa, вид с воздуха" loading="lazy"><div class="gallery__caption"></div></div>
+      <div class="gallery__item gallery__item--7 reveal" data-reveal><img src="img/18.jpg" alt="Бассейн, вид сверху" loading="lazy"><div class="gallery__caption"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 6. DINING ============ -->
+  <section class="dining" id="dining">
+    <div class="dining__media parallax" data-parallax="0.1" aria-hidden="true"></div>
+    <div class="container dining__container">
+      <div class="dining__content">
+        <p class="eyebrow reveal" data-reveal>Гастрономия</p>
+        <h2 class="section-title section-title--light reveal" data-reveal>Aeliana</h2>
+        <p class="dining__lead reveal" data-reveal>Шеф Марк Веленти работает без фиксированного меню: блюда собираются вокруг того, что рыбацкая лодка привезла этим утром. Овощи — из питомника отеля в трёхстах метрах от кухни.</p>
+
+        <div class="dining__details">
+          <div class="dining__detail reveal" data-reveal>
+            <span class="dining__detail-label">Кухня</span>
+            <span class="dining__detail-value">Средиземноморская, авторская</span>
+          </div>
+          <div class="dining__detail reveal" data-reveal>
+            <span class="dining__detail-label">Винная карта</span>
+            <span class="dining__detail-value">380 позиций, погреб в скале</span>
+          </div>
+          <div class="dining__detail reveal" data-reveal>
+            <span class="dining__detail-label">Посадка</span>
+            <span class="dining__detail-value">24 места, терраса и зал</span>
+          </div>
+        </div>
+
+        <a href="#booking" class="btn btn--outline btn--outline-light btn--magnetic" data-magnetic>Забронировать столик</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. SPA & WELLNESS ============ -->
+  <section class="spa" id="spa">
+    <div class="container spa__grid">
+      <div class="spa__content">
+        <p class="eyebrow reveal" data-reveal>Спа и велнес</p>
+        <h2 class="section-title reveal" data-reveal>Час, в котором<br>ничего не нужно решать</h2>
+        <p class="spa__lead reveal" data-reveal>Программы строятся на местных травах и морской соли, которую выпаривают в трёх километрах от отеля. Хаммам вырезан из цельного известнякового блока — свод держится без единой опоры.</p>
+
+        <ul class="spa__list">
+          <li class="spa__item reveal" data-reveal>
+            <span class="spa__item-title">Массаж с горячим камнем</span>
+            <span class="spa__item-time">75 минут</span>
+          </li>
+          <li class="spa__item reveal" data-reveal>
+            <span class="spa__item-title">Ритуал морской соли</span>
+            <span class="spa__item-time">90 минут</span>
+          </li>
+          <li class="spa__item reveal" data-reveal>
+            <span class="spa__item-title">Утренняя йога на террасе</span>
+            <span class="spa__item-time">6:30, ежедневно</span>
+          </li>
+          <li class="spa__item reveal" data-reveal>
+            <span class="spa__item-title">Хаммам и холодный бассейн</span>
+            <span class="spa__item-time">свободное посещение</span>
+          </li>
+        </ul>
+      </div>
+      </div>
+
+      <div class="spa__media reveal" data-reveal>
+  <div class="spa__image--main"><img src="img/21.jpg" alt="Спа Kessaria"></div>
+  <div class="spa__image spa__image--small parallax" data-parallax="0.22"><img src="img/22.jpg" alt="Хаммам из известняка"></div>
+      </div>
+  </section>
+
+  <!-- ============ 8. WHY KESSARIA ============ -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="why__header">
+        <p class="eyebrow reveal" data-reveal>Пять причин</p>
+        <h2 class="section-title reveal" data-reveal>Почему гости возвращаются</h2>
+      </div>
+
+      <div class="why__list">
+        <div class="why__row reveal" data-reveal>
+          <span class="why__num">Расположение</span>
+          <p class="why__text">Единственный отель на этом мысе — соседей нет по определению рельефа, а не по счастливой случайности.</p>
+        </div>
+        <div class="why__row reveal" data-reveal>
+          <span class="why__num">Архитектура</span>
+          <p class="why__text">Здание проектировали три года, чтобы ни один номер не смотрел в стену соседнего крыла.</p>
+        </div>
+        <div class="why__row reveal" data-reveal>
+          <span class="why__num">Персонал</span>
+          <p class="why__text">За каждым гостем закрепляют одного и того же администратора на весь срок пребывания — с первого дня до отъезда.</p>
+        </div>
+        <div class="why__row reveal" data-reveal>
+          <span class="why__num">Гастрономия</span>
+          <p class="why__text">Меню без печати: то, что привезли утром, определяет ужин — не наоборот.</p>
+        </div>
+        <div class="why__row reveal" data-reveal>
+          <span class="why__num">Приватность</span>
+          <p class="why__text">Двенадцать номеров на 340 метров береговой линии — на пляже редко бывает больше четырёх человек одновременно.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 9. TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="eyebrow eyebrow--center reveal" data-reveal>Отзывы гостей</p>
+
+      <div class="testimonial-slider reveal" data-reveal>
+        <div class="testimonial-slider__track" id="testimonialTrack">
+          <blockquote class="testimonial">
+            <p class="testimonial__text">Мы приехали на четыре дня, а уехали через десять. Никто не звонил напомнить о поздней оплате за продлённый номер — просто продлили и прислали новый счёт.</p>
+            <footer class="testimonial__author">Анна и Дмитрий, Presidential Suite</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p class="testimonial__text">Утренняя йога на террасе — то, ради чего стоит переставить будильник на 6:15. Ниже — только вода, и больше ничего.</p>
+            <footer class="testimonial__author">Ирина, Junior Suite</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p class="testimonial__text">Спросили у нашего администратора, где местные едят рыбу — через час нас туда отвёз водитель отеля, без всякой доплаты.</p>
+            <footer class="testimonial__author">Сергей, Private Villa</footer>
+          </blockquote>
+        </div>
+
+        <div class="testimonial-slider__controls">
+          <button class="testimonial-slider__btn" id="testimonialPrev" aria-label="Предыдущий отзыв">←</button>
+          <div class="testimonial-slider__dots" id="testimonialDots"></div>
+          <button class="testimonial-slider__btn" id="testimonialNext" aria-label="Следующий отзыв">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10. OFFERS ============ -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="offers__header">
+        <p class="eyebrow reveal" data-reveal>Пакеты</p>
+        <h2 class="section-title reveal" data-reveal>Поводы приехать</h2>
+      </div>
+
+      <div class="offers__grid">
+        <article class="offer-card reveal" data-reveal>
+          <div class="offer-card__media offer-card__media--romantic"><img src="img/7.jpg" alt="Romantic Escape" loading="lazy"></div>
+          <div class="offer-card__body">
+            <h3 class="offer-card__title">Romantic Escape</h3>
+            <p class="offer-card__desc">Ужин на приватной террасе, лепестки роз — по запросу, а не по умолчанию.</p>
+            <span class="offer-card__meta">3 ночи · Executive Suite</span>
+          </div>
+        </article>
+
+        <article class="offer-card reveal" data-reveal>
+          <div class="offer-card__media offer-card__media--family"><img src="img/8.jpg" alt="Family Weekend" loading="lazy"></div>
+          <div class="offer-card__body">
+            <h3 class="offer-card__title">Family Weekend</h3>
+            <p class="offer-card__desc">Детский клуб с утра, лестница к пляжу — весь день, взрослым остаётся терраса.</p>
+            <span class="offer-card__meta">2 ночи · Family Suite</span>
+          </div>
+        </article>
+
+        <article class="offer-card reveal" data-reveal>
+          <div class="offer-card__media offer-card__media--wellness"><img src="img/9.jpg" alt="Wellness Retreat" loading="lazy"></div>
+          <div class="offer-card__body">
+            <h3 class="offer-card__title">Wellness Retreat</h3>
+            <p class="offer-card__desc">Три спа-программы, йога на рассвете, меню без сахара и алкоголя — по желанию.</p>
+            <span class="offer-card__meta">4 ночи · Junior Suite</span>
+          </div>
+        </article>
+
+        <article class="offer-card reveal" data-reveal>
+          <div class="offer-card__media offer-card__media--business"><img src="img/10.jpg" alt="Business Stay" loading="lazy"></div>
+          <div class="offer-card__body">
+            <h3 class="offer-card__title">Business Stay</h3>
+            <p class="offer-card__desc">Переговорная с видом на мыс, трансфер в аэропорт включён в тариф.</p>
+            <span class="offer-card__meta">2 ночи · Deluxe Room</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11. LOCATION / MAP ============ -->
+  <section class="location" id="location">
+    <div class="container location__grid">
+      <div class="location__content">
+        <p class="eyebrow reveal" data-reveal>Расположение</p>
+        <h2 class="section-title reveal" data-reveal>Мыс Караташ,<br>южное побережье</h2>
+
+        <ul class="location__list">
+          <li class="location__row reveal" data-reveal>
+            <span class="location__row-label">Аэропорт</span>
+            <span class="location__row-value">50 минут на автомобиле</span>
+          </li>
+          <li class="location__row reveal" data-reveal>
+            <span class="location__row-label">Ближайший город</span>
+            <span class="location__row-value">18 минут, набережная и порт</span>
+          </li>
+          <li class="location__row reveal" data-reveal>
+            <span class="location__row-label">Винодельни региона</span>
+            <span class="location__row-value">25–40 минут, три маршрута</span>
+          </li>
+          <li class="location__row reveal" data-reveal>
+            <span class="location__row-label">Трансфер</span>
+            <span class="location__row-value">включён при брони от 3 ночей</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="location__map" role="img" aria-label="Карта расположения отеля Kessaria на мысе Караташ">
+        <div class="location__map-pin">
+          <span class="location__map-pin-dot"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 12. CTA ============ -->
+  <section class="cta" id="booking">
+    <div class="cta__bg parallax" data-parallax="0.08" aria-hidden="true"></div>
+    <div class="container cta__inner">
+      <p class="eyebrow eyebrow--light eyebrow--center reveal" data-reveal>Бронирование</p>
+      <h2 class="cta__title reveal" data-reveal>Ваш следующий отдых<br>начинается здесь</h2>
+      <p class="cta__subtitle reveal" data-reveal>Двенадцать номеров — бронирование напрямую отвечает за наличие мест точнее любого агрегатора.</p>
+
+      <form class="cta__form reveal" data-reveal id="bookingForm" novalidate>
+        <div class="cta__form-row">
+          <div class="field">
+            <label class="field__label" for="checkin">Заезд</label>
+            <input class="field__input" type="date" id="checkin" name="checkin" required>
+          </div>
+          <div class="field">
+            <label class="field__label" for="checkout">Выезд</label>
+            <input class="field__input" type="date" id="checkout" name="checkout" required>
+          </div>
+          <div class="field">
+            <label class="field__label" for="guests">Гости</label>
+            <select class="field__input" id="guests" name="guests">
+              <option>1 гость</option>
+              <option selected>2 гостя</option>
+              <option>3 гостя</option>
+              <option>4+ гостя</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary btn--large btn--magnetic" data-magnetic>Проверить наличие номеров</button>
+        <p class="cta__form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="container footer__top">
+    <div class="footer__col footer__col--brand">
+      <p class="footer__logo">Kessaria</p>
+      <p class="footer__address">Мыс Караташ, южное побережье<br>+7 800 555 01 47<br>stay@kessaria.com</p>
+    </div>
+
+    <nav class="footer__col" aria-label="Навигация в подвале">
+      <p class="footer__col-title">Отель</p>
+      <a href="#about" class="footer__link">О нас</a>
+      <a href="#rooms" class="footer__link">Номера</a>
+      <a href="#dining" class="footer__link">Ресторан</a>
+      <a href="#spa" class="footer__link">Спа</a>
+    </nav>
+
+    <nav class="footer__col" aria-label="Гостям">
+      <p class="footer__col-title">Гостям</p>
+      <a href="#offers" class="footer__link">Спецпредложения</a>
+      <a href="#location" class="footer__link">Как добраться</a>
+      <a href="#booking" class="footer__link">Бронирование</a>
+      <a href="#testimonials" class="footer__link">Отзывы</a>
+    </nav>
+
+    <div class="footer__col footer__col--newsletter">
+      <p class="footer__col-title">Быть в курсе</p>
+      <p class="footer__newsletter-text">Письмо раз в сезон — новое меню, программы спа, свободные даты.</p>
+      <form class="footer__form" id="newsletterForm">
+        <input class="footer__form-input" type="email" placeholder="Ваш e-mail" required aria-label="E-mail для подписки">
+        <button class="footer__form-btn" type="submit" aria-label="Подписаться">→</button>
+      </form>
+      <div class="footer__social">
+        <a href="#" class="footer__social-link" aria-label="Instagram">Instagram</a>
+        <a href="#" class="footer__social-link" aria-label="Telegram">Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p class="footer__copy">© 2026 Kessaria. Все права защищены.</p>
+    <div class="footer__legal">
+      <a href="#" class="footer__legal-link">Политика конфиденциальности</a>
+      <a href="#" class="footer__legal-link">Условия бронирования</a>
+    </div>
+  </div>
+</footer>
+
+<script src="Hotel.js"></script>
+</body>
+</html>
